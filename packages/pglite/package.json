@@ -104,9 +104,9 @@
     "bun": "^1.1.30",
     "concurrently": "^8.2.2",
     "http-server": "^14.1.1",
-    "playwright": "^1.48.0",
+    "playwright": "^1.55.1",
     "tinytar": "^0.1.0",
-    "vitest": "^2.1.2"
+    "vitest": "^3.2.6"
   },
   "browser": {
     "fs": false,
